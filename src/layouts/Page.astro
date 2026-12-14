@@ -10,9 +10,11 @@ interface Props {
   lang?: string
   /** Keep the page out of search results (the 404 page). */
   noindex?: boolean
+  /** Put before the path in the visit counts, so the 404 page's visits don't look like real pages. */
+  countPrefix?: string
 }
 
-const { title, description, lang = 'en-CA', noindex = false } = Astro.props
+const { title, description, lang = 'en-CA', noindex = false, countPrefix = '' } = Astro.props
 const canonical = new URL(Astro.url.pathname, Astro.site)
 const card = new URL('/social-card.png', Astro.site)
 ---
@@ -62,7 +64,16 @@ const card = new URL('/social-card.png', Astro.site)
       <slot />
     </main>
     <footer class="mt-20 border-t border-rule pt-4 text-sm text-muted">
-      <p><a href="https://joshuaheagle.com">Joshua Heagle</a> &copy; {new Date().getFullYear()}</p>
+      <p><a href="https://joshuaheagle.com">Joshua Heagle</a> &copy; {new Date().getFullYear()} &middot; <a href="/privacy/">Privacy</a></p>
     </footer>
+    <script is:inline define:vars={{ countPrefix, liveHost: Astro.site?.hostname }}>
+      // GoatCounter skips localhost, but not evanget.fit.local: only count visits to the live site
+      window.goatcounter = {
+        no_onload: location.hostname !== liveHost,
+        path: (path) => countPrefix + path
+      }
+    </script>
+    <script is:inline data-goatcounter="https://evangetfit.goatcounter.com/count" async src="https://gc.zgo.at/count.js"
+    ></script>
   </body>
 </html>

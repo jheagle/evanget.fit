@@ -1,0 +1,46 @@
+---
+import Page from '../layouts/Page.astro'
+---
+
+<Page title="Privacy | evanget.fit" description="What evanget.fit counts when you visit, and how to opt out.">
+  <div class="max-w-prose">
+    <h1 class="text-4xl font-bold tracking-tight">Privacy</h1>
+    <p class="mt-6 text-xl">
+      This site counts visits so I can see what people read and what to improve. It does that without cookies, without
+      storing your IP address, and without following you to other sites. There are no ads and nothing is sold.
+    </p>
+
+    <h2 class="mt-10 text-2xl font-semibold">Visits: GoatCounter</h2>
+    <p class="mt-3">
+      Pages here load <a href="https://www.goatcounter.com">GoatCounter</a>, a small, open-source analytics service. For
+      each visit it counts the page, the site you came from, your browser and operating system (not the full browser
+      string), your screen width, your language, and your country (worked out from your IP address, which is not stored).
+      GoatCounter stores nothing in your browser and doesn’t share the data with anyone. It is run from Ireland and keeps
+      the data on servers in Finland and Germany.
+      <a href="https://www.goatcounter.com/help/privacy">GoatCounter’s own privacy page</a> has the details.
+    </p>
+
+    <h2 class="mt-10 text-2xl font-semibold">Hosting</h2>
+    <p class="mt-3">
+      The site is served by GitHub Pages. Like any web host, GitHub sees the requests your browser makes; its
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+        >privacy statement</a
+      > covers that.
+    </p>
+
+    <h2 class="mt-10 text-2xl font-semibold">Opting out</h2>
+    <p class="mt-3">
+      To stop your visits being counted in one browser, open
+      <a href="/#toggle-goatcounter">evanget.fit/#toggle-goatcounter</a> and confirm. Your browser remembers the choice;
+      do it again to switch counting back on. Blocking <code>gc.zgo.at</code> with a content blocker works too, and the
+      site works the same either way.
+    </p>
+
+    <h2 class="mt-10 text-2xl font-semibold">Questions</h2>
+    <p class="mt-3">
+      If anything here is unclear, <a href="https://joshuaheagle.com/#lets-chat">get in touch</a>.
+    </p>
+
+    <p class="mt-10 text-sm text-muted">Last updated 13 December 2026.</p>
+  </div>
+</Page>
