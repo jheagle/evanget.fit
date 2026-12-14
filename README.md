@@ -1,2 +1,18 @@
 # evanget.fit
-evanget.fit: Joshua Heagle's fitness journey, training and tools
+
+The source of [evanget.fit](https://evanget.fit): Joshua Heagle's fitness journey, training and tools.
+
+A static site built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com). It ships plain HTML
+and CSS, with no JavaScript in the browser.
+
+```sh
+npm ci
+npm run dev      # local server with live reload
+npm run check    # type check
+npm run build    # writes dist/
+```
+
+- `src/pages/` has the pages; the homepage's words are in `src/pages/index.astro`.
+- `src/images/` has photos that the build resizes; `public/` is copied as is.
+- Check every photo and video for location data before committing it: this repo is public.
+- Merging to `main` publishes the site (`.github/workflows/deploy.yml`).

@@ -1,0 +1,169 @@
+---
+import { Image } from 'astro:assets'
+import Page from '../layouts/Page.astro'
+import halfMarathon from '../images/2025-toronto-half-marathon.jpg'
+import tryATri from '../images/2026-cornwall-try-a-tri-running.jpg'
+import deadHang from '../images/2026-toronto-pride-5k-deadhang.jpg'
+
+const milestones = [
+  { when: 'Late 2023', what: 'Two months into a new gym routine: appendicitis, and six days in hospital.' },
+  { when: 'Early 2024', what: 'Back at the gym. I ran on the treadmill to warm up, and kept going.' },
+  { when: 'June 2024', what: 'First 10K, in Whitby.' },
+  { when: 'May 2025', what: 'Toronto half marathon in 1:45:01, the time I’d hoped for.' },
+  { when: '2025', what: '39 km for my 39th birthday.' },
+  { when: '2026', what: '40 km for my 40th, and a first try-a-tri, in Cornwall.' }
+]
+
+const videos = [
+  {
+    file: 'progress-2022-to-2026',
+    width: 1024,
+    height: 1280,
+    label: 'Slideshow of progress photos from March 2022 to January 2026',
+    caption: 'Four years of progress, March 2022 to January 2026.'
+  },
+  {
+    file: 'chin-ups-25lbs',
+    width: 720,
+    height: 1280,
+    label: 'Joshua doing six chin-ups with a 25 lb plate on a belt',
+    caption: 'Six weighted chin-ups with 25 lbs.'
+  }
+]
+
+const goals = ['A 5K under 20 minutes', 'A 225 lb bench press', 'My first muscle-up']
+
+const accounts = [
+  { name: 'Instagram', href: 'https://www.instagram.com/evan.get.fit/' },
+  { name: 'YouTube', href: 'https://www.youtube.com/@EvanGetFit' },
+  { name: 'Strava', href: 'https://www.strava.com/athletes/136044729' },
+  { name: 'Facebook', href: 'https://www.facebook.com/evan.get.fit' }
+]
+---
+
+<Page
+  title="evanget.fit | Lifting, running and swimming"
+  description="How Joshua Heagle went from a hospital bed to a half marathon: lifting, running and swimming, what worked, and how to start."
+>
+  <section class="grid items-center gap-8 md:grid-cols-5 md:gap-12">
+    <div class="md:col-span-3">
+      <h1 class="text-4xl font-bold tracking-tight lg:text-6xl">
+        From a hospital bed to a <span class="text-accent">half marathon</span>
+      </h1>
+      <p class="mt-6 max-w-prose text-xl text-muted">
+        I’m Joshua, <a href="https://www.instagram.com/evan.get.fit/">@evan.get.fit</a>. I started running as a warm-up
+        and kept going. Now I lift, run and swim, and this is where I share how I train and what I learn.
+      </p>
+    </div>
+    <figure class="md:col-span-2">
+      <Image
+        class="max-h-[34rem] w-full rounded-lg object-cover object-top"
+        src={halfMarathon}
+        widths={[480, 768, 1205]}
+        sizes="(min-width: 64rem) 24rem, (min-width: 48rem) 36vw, 100vw"
+        priority
+        alt="Joshua on the finish podium of the 2025 Toronto half marathon, the clock above reading 1:45:01"
+      />
+      <figcaption class="mt-2 text-sm text-muted">Toronto half marathon, May 2025.</figcaption>
+    </figure>
+  </section>
+
+  <section class="mt-20">
+    <h2 class="text-3xl font-semibold">So far</h2>
+    <ol class="mt-6 max-w-3xl border-t border-rule">
+      {
+        milestones.map(({ when, what }) => (
+          <li class="border-b border-rule py-4 sm:flex sm:gap-6">
+            <span class="block w-32 flex-none font-heading font-semibold text-accent">{when}</span>
+            <span>{what}</span>
+          </li>
+        ))
+      }
+    </ol>
+    <div class="mt-10 grid gap-8 sm:grid-cols-2">
+      <figure>
+        <Image
+          class="aspect-square w-full rounded-lg object-cover object-bottom"
+          src={tryATri}
+          widths={[480, 768, 1067]}
+          sizes="(min-width: 64rem) 30rem, (min-width: 40rem) 46vw, 100vw"
+          alt="Joshua running the last leg of the Cornwall try-a-tri, with other runners on the path"
+        />
+        <figcaption class="mt-2 text-sm text-muted">The run leg of the Cornwall try-a-tri, 2026.</figcaption>
+      </figure>
+      <figure>
+        <Image
+          class="aspect-square w-full rounded-lg object-cover"
+          src={deadHang}
+          widths={[480, 768, 1200]}
+          sizes="(min-width: 64rem) 30rem, (min-width: 40rem) 46vw, 100vw"
+          alt="Joshua, wearing a race medal, pointing at a dead-hang challenge scoreboard that shows 1:45"
+        />
+        <figcaption class="mt-2 text-sm text-muted">
+          Second in the dead-hang challenge after the 2026 Toronto Pride 5K: 1:45, the same digits as my half marathon.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="mt-20">
+    <h2 class="text-3xl font-semibold">In motion</h2>
+    <div class="mt-6 flex flex-wrap items-start gap-8">
+      {
+        videos.map(({ file, width, height, label, caption }) => (
+          <figure class="w-72 max-w-full">
+            <video
+              class="h-auto w-full rounded-lg"
+              controls
+              playsinline
+              preload="none"
+              width={width}
+              height={height}
+              poster={`/video/${file}-poster.jpg`}
+              src={`/video/${file}.mp4`}
+              aria-label={label}
+            />
+            <figcaption class="mt-2 text-sm text-muted">{caption}</figcaption>
+          </figure>
+        ))
+      }
+    </div>
+  </section>
+
+  <div class="mt-20 grid gap-16 md:grid-cols-2 md:gap-12">
+    <section>
+      <h2 class="text-3xl font-semibold">How I train</h2>
+      <p class="mt-4">
+        Weights two or three times a week, runs two or three times, and a swim or two. A week might go gym, run, swim,
+        rest, repeat. When I sign up for an event, training for it comes first.
+      </p>
+      <p class="mt-4">
+        The rule I follow most is recovery. I space workouts by the muscles they use, and my legs get two full days of
+        rest before I try for a new lift or a new running goal.
+      </p>
+    </section>
+    <section>
+      <h2 class="text-3xl font-semibold">What I’m chasing</h2>
+      <ul class="mt-4 space-y-3">
+        {goals.map((goal) => <li class="border-l-4 border-accent pl-4 font-heading text-xl">{goal}</li>)}
+      </ul>
+    </section>
+  </div>
+
+  <section class="mt-20">
+    <h2 class="text-3xl font-semibold">If you’re starting</h2>
+    <ul class="mt-4 max-w-prose list-disc space-y-3 pl-5 marker:text-accent">
+      <li><strong>Find a way of moving you enjoy, and do it often.</strong> A daily walk counts.</li>
+      <li><strong>Get your bloodwork done.</strong> It’s easier to fix things early.</li>
+      <li><strong>Plan your rest.</strong> Sore muscles are still recovering, so train something else that day.</li>
+    </ul>
+  </section>
+
+  <section class="mt-20">
+    <h2 class="text-3xl font-semibold">Follow along</h2>
+    <p class="mt-4">I post workouts, races and progress as I go.</p>
+    <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-lg">
+      {accounts.map(({ name, href }) => <li><a class="inline-block py-1" href={href}>{name}</a></li>)}
+    </ul>
+  </section>
+</Page>
