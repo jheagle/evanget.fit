@@ -7,13 +7,13 @@ imageAlt: Joshua on the finish podium of the 2025 Toronto half marathon, the clo
 imageCaption: Toronto half marathon, May 2025.
 ---
 
-I've been interested in lifting since I was a teenager. I read the books and the magazines, but for years I didn't make much progress: I didn't eat enough protein, and I didn't have good access to equipment. Before my first child was born I went to the gym for a couple of years, but my diet wasn't great, I gained a lot of weight, and I just focused on lifting heavier.
+I've been interested in lifting since I was a teenager. I read fitness books and the magazines, but for years I didn't make much progress: I didn't eat enough protein, and I didn't have good access to equipment. Before my first child was born I went to the gym for a couple of years, but my diet wasn't great, I gained a lot of weight, and I only focused on lifting heavier.
 
 ## 2022: the checkup
 
 In 2022 I had my first real checkup with bloodwork. The results weren't what I wanted to see, so I changed how I ate. A year later, in July 2023, my bloodwork was good again.
 
-I hadn't known anything was off until I saw the numbers. That's why I think regular bloodwork matters: it shows you things you can't feel yet, while they're still easier to change. And when you do make a change, the next test tells you if it's working.
+I didn't know anything was off until I saw the numbers. That's why I think regular bloodwork matters: it shows you things you can't feel yet, while they're still easier to change. And when you do make a change, the next test tells you if it's working.
 
 ## 2023: the gym, then the hospital
 
@@ -21,7 +21,7 @@ In September 2023 I added a new gym membership to the diet changes and started t
 
 ## 2024: running, by accident
 
-When I got back to the gym, I started running on the treadmill as a warm-up, and found I enjoyed it more than I expected. In June 2024 I ran my first 10K race, in Whitby. A month later I visited Muscle Beach in Santa Monica, balancing bodybuilding with a lot of running. In September, a year into the gym, I started sharing my training and tracking my workouts. Then I signed up for a half marathon, which meant training through the winter.
+When I got back to the gym, I started running on the treadmill as a warm-up, and found I enjoyed it more than I expected. After a follow-up appointment, I even jogged all the way home from the hospital because I didn't feel like waiting for the bus. In June 2024 I ran my first 10K race, in Whitby. A month later I visited Muscle Beach in Santa Monica, balancing bodybuilding with a lot of running. In September, a year into the gym, I started sharing my training and tracking my workouts. Then I signed up for a half marathon, which meant training through the winter.
 
 ## 2025: the half marathon
 
@@ -33,7 +33,7 @@ That same month I ran 39 km for my 39th birthday. The first half felt good. The 
 
 ## 2026: 40 km, and the swim
 
-For my 40th I ran 40 km, and it went far better than the year before: 40 minutes less running time, for an extra kilometre. It still didn't go to plan. My route was supposed to follow the water at Rouge Beach, but the path across the Rouge River was closed. The detour took me a long way north, uphill, and back down again. I turned around at the 20 km mark instead of the spot I'd planned, more tired than I should have been, and I couldn't hold my pace. I'd hoped to finish in under four hours, and missed it by a few minutes, not counting breaks.
+For my 40th I ran 40 km, and it went far better than the year before: 40 minutes less running time, for an extra kilometre. It still didn't go to plan. My route was supposed to follow the water at Rouge Beach, but the path across the Rouge River was closed. The detour took me a long way North, uphill, and back down again. I turned around at the 20 km mark instead of the spot I'd planned, more tired than I should have been, and I couldn't hold my pace. I'd hoped to finish in under four hours, and missed it by a few minutes, not counting breaks.
 
 A month later I did my first try-a-tri, in Cornwall: a 200 m swim, a 10 km ride and a 2.5 km run. It was a cold, rainy day. In the dark open water I lost all confidence in my swimming and had a panic attack, and I grabbed the safety boat a few times. But I got out of the water and finished. The ride, on my dad's rusty old Raleigh, and the run both went well.
 
