@@ -14,6 +14,7 @@ npm run build    # writes dist/
 ```
 
 - `src/pages/` has the pages; the homepage's words are in `src/pages/index.astro`.
+- `src/content/posts/` has the posts, one Markdown file each; the file name is the address.
 - `src/images/` has photos that the build resizes; `public/` is copied as is.
 - Check every photo and video for location data before committing it: this repo is public.
 - Merging to `main` publishes the site (`.github/workflows/deploy.yml`).

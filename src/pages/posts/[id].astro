@@ -1,0 +1,35 @@
+---
+import { Image } from 'astro:assets'
+import { getCollection, render } from 'astro:content'
+import Page from '../../layouts/Page.astro'
+
+export const getStaticPaths = async () =>
+  (await getCollection('posts')).map((post) => ({ params: { id: post.id }, props: { post } }))
+
+const { post } = Astro.props
+const { title, date, summary, image, imageAlt, imageCaption } = post.data
+const { Content } = await render(post)
+// Dates in the files have no time, so they are read as UTC: show them as UTC too, or they'd be a day early
+const shownDate = date.toLocaleDateString('en-CA', { dateStyle: 'long', timeZone: 'UTC' })
+---
+
+<Page title={`${title} | evanget.fit`} description={summary}>
+  <article class="max-w-prose">
+    <h1 class="text-4xl font-bold tracking-tight lg:text-5xl">{title}</h1>
+    <p class="mt-4 text-muted"><time datetime={date.toISOString().slice(0, 10)}>{shownDate}</time></p>
+    <figure class="mt-8">
+      <Image
+        class="max-h-[34rem] w-full rounded-lg object-cover object-top"
+        src={image}
+        widths={[480, 768, 1205]}
+        sizes="(min-width: 40rem) 36rem, 100vw"
+        priority
+        alt={imageAlt}
+      />
+      <figcaption class="mt-2 text-sm text-muted">{imageCaption}</figcaption>
+    </figure>
+    <div class="post mt-8">
+      <Content />
+    </div>
+  </article>
+</Page>
