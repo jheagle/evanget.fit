@@ -1,14 +1,17 @@
 ---
 import { Image } from 'astro:assets'
+import { getCollection } from 'astro:content'
 import Page from '../layouts/Page.astro'
 import halfMarathon from '../images/2025-toronto-half-marathon.jpg'
 import tryATri from '../images/2026-cornwall-try-a-tri-running.jpg'
 import deadHang from '../images/2026-toronto-pride-5k-deadhang.jpg'
 
+const posts = (await getCollection('posts')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+
 const milestones = [
   { when: 'Late 2023', what: 'Two months into a new gym routine: appendicitis, and six days in hospital.' },
   { when: 'Early 2024', what: 'Back at the gym. I ran on the treadmill to warm up, and kept going.' },
-  { when: 'June 2024', what: 'First 10K, in Whitby.' },
+  { when: 'June 2024', what: 'First 10K race, in Whitby.' },
   { when: 'May 2025', what: 'Toronto half marathon in 1:45:01, the time I’d hoped for.' },
   { when: '2025', what: '39 km for my 39th birthday.' },
   { when: '2026', what: '40 km for my 40th, and a first try-a-tri, in Cornwall.' }
@@ -66,6 +69,20 @@ const accounts = [
       />
       <figcaption class="mt-2 text-sm text-muted">Toronto half marathon, May 2025.</figcaption>
     </figure>
+  </section>
+
+  <section class="mt-20">
+    <h2 class="text-3xl font-semibold">Read</h2>
+    <ul class="mt-4 max-w-prose space-y-6">
+      {
+        posts.map(({ id, data }) => (
+          <li>
+            <a class="font-heading text-xl font-semibold" href={`/posts/${id}/`}>{data.title}</a>
+            <p class="mt-1 text-muted">{data.summary}</p>
+          </li>
+        ))
+      }
+    </ul>
   </section>
 
   <section class="mt-20">
