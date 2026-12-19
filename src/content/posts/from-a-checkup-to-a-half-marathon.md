@@ -3,7 +3,7 @@ title: From a checkup to a half marathon
 date: 2026-12-18
 summary: A first real checkup in 2022, appendicitis in 2023, then a half marathon, a 40 km birthday run and a rough first try-a-tri. What changed, and what I'd tell anyone starting.
 image: ../../images/2025-toronto-half-marathon.jpg
-imageAlt: Joshua on the finish podium of the 2025 Toronto half marathon, the clock above reading 1:45:01
+imageAlt: Evan on the finish podium of the 2025 Toronto half marathon, the clock above reading 1:45:01
 imageCaption: Toronto half marathon, May 2025.
 ---
 
@@ -37,7 +37,7 @@ For my 40th I ran 40 km, and it went far better than the year before: 40 minutes
 
 A month later I did my first try-a-tri, in Cornwall: a 200 m swim, a 10 km ride and a 2.5 km run. It was a cold, rainy day. In the dark open water I lost all confidence in my swimming and had a panic attack, and I grabbed the safety boat a few times. But I got out of the water and finished. The ride, on my dad's rusty old Raleigh, and the run both went well.
 
-![Joshua running at the 2026 Cornwall try-a-tri](../../images/2026-cornwall-try-a-tri-running.jpg)
+![Evan running at the 2026 Cornwall try-a-tri](../../images/2026-cornwall-try-a-tri-running.jpg)
 
 I still have trouble swimming since that day, and the fear hasn't gone away. I've kept going to the pool anyway.
 
