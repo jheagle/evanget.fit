@@ -1,6 +1,6 @@
 # evanget.fit
 
-The source of [evanget.fit](https://evanget.fit): Joshua Heagle's fitness journey, training and tools.
+The source of [evanget.fit](https://evanget.fit): Joshua Evan Heagle's fitness journey, training and tools.
 
 A static site built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com). It ships plain HTML
 and CSS; the only JavaScript in the browser is [GoatCounter](https://www.goatcounter.com)'s visit counter, which counts

@@ -2,7 +2,7 @@
   "name": "evanget.fit",
   "version": "0.0.0",
   "private": true,
-  "description": "evanget.fit: Joshua Heagle's fitness journey, training and tools",
+  "description": "evanget.fit: Joshua Evan Heagle's fitness journey, training and tools",
   "type": "module",
   "scripts": {
     "dev": "astro dev",
