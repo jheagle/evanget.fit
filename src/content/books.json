@@ -1,0 +1,616 @@
+[
+  {
+    "id": "the-silk-roads",
+    "title": "The Silk Roads",
+    "author": "Peter Frankopan",
+    "started": "2026-11-05",
+    "status": "reading",
+    "finished": null,
+    "notes": null,
+    "format": "book",
+    "tags": [
+      "history",
+      "geography",
+      "religion",
+      "culture",
+      "society",
+      "social studies",
+      "economics"
+    ],
+    "cover": "../images/books/the-silk-roads.webp"
+  },
+  {
+    "id": "invisible-women",
+    "title": "Invisible Women",
+    "author": "Caroline Criado-Perez",
+    "started": "2026-10-22",
+    "status": "finished",
+    "finished": "2026-11-07",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "statistics",
+      "social studies",
+      "society",
+      "culture",
+      "feminism",
+      "human rights",
+      "intersectionality"
+    ],
+    "cover": "../images/books/invisible-women.webp"
+  },
+  {
+    "id": "unlearning-shame-how-we-can-reject-self-blame-culture",
+    "title": "Unlearning Shame: How we can reject self-blame culture",
+    "author": "Devon Price, Phd",
+    "started": "2026-09-13",
+    "status": "finished",
+    "finished": "2026-09-20",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "psychology",
+      "mental health",
+      "human rights",
+      "purity culture",
+      "healing",
+      "trauma"
+    ],
+    "cover": "../images/books/unlearning-shame-how-we-can-reject-self-blame-culture.webp"
+  },
+  {
+    "id": "sword-of-destiny",
+    "title": "Sword of Destiny",
+    "author": "Andrzej Sapkowski",
+    "started": "2026-08-20",
+    "status": "reading",
+    "finished": null,
+    "notes": null,
+    "format": "ebook",
+    "tags": [
+      "fiction",
+      "fantasy",
+      "romance",
+      "adventure"
+    ],
+    "cover": "../images/books/sword-of-destiny.webp"
+  },
+  {
+    "id": "the-communist-manifesto",
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx",
+    "started": "2026-08-09",
+    "status": "dnf",
+    "finished": null,
+    "notes": null,
+    "format": "ebook",
+    "tags": [
+      "social studies",
+      "capitalism",
+      "society",
+      "philosophy"
+    ],
+    "cover": "../images/books/the-communist-manifesto.webp"
+  },
+  {
+    "id": "how-europe-underdeveloped-africa",
+    "title": "How Europe Underdeveloped Africa",
+    "author": "Walter Rodney",
+    "started": "2026-08-09",
+    "status": "finished",
+    "finished": "2026-08-28",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "social studies",
+      "capitalism",
+      "society",
+      "philosophy",
+      "economics",
+      "history",
+      "colonisation",
+      "classism"
+    ],
+    "cover": "../images/books/how-europe-underdeveloped-africa.webp"
+  },
+  {
+    "id": "the-kink-machine-the-hidden-business-of-adult-entertainment",
+    "title": "The Kink Machine: The hidden business of adult entertainment",
+    "author": "Patricia Nilsson, Alex Barker",
+    "started": "2026-07-24",
+    "status": "finished",
+    "finished": "2026-07-24",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "social studies",
+      "economics",
+      "purity culture",
+      "nsfw"
+    ],
+    "cover": "../images/books/the-kink-machine-the-hidden-business-of-adult-entertainment.webp"
+  },
+  {
+    "id": "adult-add",
+    "title": "Adult ADD",
+    "author": "Stephanie Moulton Sarkis",
+    "started": "2026-06-18",
+    "status": "dnf",
+    "finished": null,
+    "notes": null,
+    "format": "ebook",
+    "tags": [
+      "psychology",
+      "mental health"
+    ],
+    "cover": "../images/books/adult-add.webp"
+  },
+  {
+    "id": "driven-to-distraction",
+    "title": "Driven to Distraction",
+    "author": "Edward M. Hallowell",
+    "started": "2026-05-27",
+    "status": "finished",
+    "finished": "2026-06-03",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "psychology",
+      "mental health",
+      "self-help"
+    ],
+    "cover": "../images/books/driven-to-distraction.webp"
+  },
+  {
+    "id": "replaceable-you",
+    "title": "Replaceable You",
+    "author": "Mary Roach",
+    "started": "2026-05-05",
+    "status": "finished",
+    "finished": "2026-05-11",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "biology",
+      "anatomy",
+      "history",
+      "innovation",
+      "human body",
+      "medical"
+    ],
+    "cover": "../images/books/replaceable-you.webp"
+  },
+  {
+    "id": "bad-feminist",
+    "title": "Bad Feminist",
+    "author": "Roxane Gay",
+    "started": "2026-04-16",
+    "status": "finished",
+    "finished": "2026-04-27",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "social studies",
+      "feminism",
+      "society",
+      "purity culture",
+      "mental health",
+      "philosophy",
+      "intersectionality"
+    ],
+    "cover": "../images/books/bad-feminist.webp"
+  },
+  {
+    "id": "difficult-women",
+    "title": "Difficult Women",
+    "author": "Roxane Gay",
+    "started": "2026-04-15",
+    "status": "dnf",
+    "finished": null,
+    "notes": null,
+    "format": "ebook",
+    "tags": [
+      "fiction",
+      "social studies",
+      "society",
+      "purity culture",
+      "intersectionality",
+      "trauma"
+    ],
+    "cover": "../images/books/difficult-women.webp"
+  },
+  {
+    "id": "the-non-monogamy-playbook-exploring-polyamory-and-open-relationships",
+    "title": "The Non-monogamy Playbook: Exploring Polyamory and Open Relationships",
+    "author": "Ruby Rare",
+    "started": "2026-04-05",
+    "status": "finished",
+    "finished": "2026-04-14",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "relationships",
+      "psychology",
+      "lifestyle",
+      "social studies",
+      "purity culture",
+      "polyamory",
+      "open relationships"
+    ],
+    "cover": "../images/books/the-non-monogamy-playbook-exploring-polyamory-and-open-relationships.webp"
+  },
+  {
+    "id": "fear-of-black-consciousness",
+    "title": "Fear of Black Consciousness",
+    "author": "Lewis R. Gordon",
+    "started": "2026-03-08",
+    "status": "finished",
+    "finished": "2026-03-19",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "social studies",
+      "trauma",
+      "intersectionality",
+      "society",
+      "psychology",
+      "race awareness",
+      "classism",
+      "capitalism",
+      "human rights",
+      "culture"
+    ],
+    "cover": "../images/books/fear-of-black-consciousness.webp"
+  },
+  {
+    "id": "becoming-a-data-head",
+    "title": "Becoming a Data Head",
+    "author": "Alex J. Gutman, Jordan Goldmeier",
+    "started": "2026-03-03",
+    "status": "finished",
+    "finished": "2026-04-03",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "technology",
+      "statistics",
+      "data",
+      "business",
+      "economics"
+    ],
+    "cover": "../images/books/becoming-a-data-head.webp"
+  },
+  {
+    "id": "it-s-not-hysteria",
+    "title": "It's Not Hysteria",
+    "author": "Dr. Karen Tang",
+    "started": "2026-01-30",
+    "status": "finished",
+    "finished": "2026-02-13",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "anatomy",
+      "health",
+      "social awareness",
+      "feminism",
+      "biology"
+    ],
+    "cover": "../images/books/it-s-not-hysteria.webp"
+  },
+  {
+    "id": "the-will-to-change",
+    "title": "The Will to Change",
+    "author": "Bell Hooks",
+    "started": "2026-01-21",
+    "status": "finished",
+    "finished": "2026-02-03",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "psychology",
+      "mental health",
+      "social awareness",
+      "self-help",
+      "feminism"
+    ],
+    "cover": "../images/books/the-will-to-change.webp"
+  },
+  {
+    "id": "all-about-love",
+    "title": "All about love",
+    "author": "Bell Hooks",
+    "started": "2026-01-20",
+    "status": "dnf",
+    "finished": null,
+    "notes": "Did not finish, didn't like it",
+    "format": "audiobook",
+    "tags": [
+      "social studies",
+      "culture",
+      "philosophy"
+    ],
+    "cover": "../images/books/all-about-love.webp"
+  },
+  {
+    "id": "the-polyamory-breakup-book",
+    "title": "The Polyamory Breakup Book",
+    "author": "Kathy Labriola",
+    "started": "2026-01-15",
+    "status": "finished",
+    "finished": "2026-01-20",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "relationships",
+      "psychology",
+      "lifestyle",
+      "social studies",
+      "purity culture",
+      "polyamory",
+      "open relationships",
+      "self-help"
+    ],
+    "cover": "../images/books/the-polyamory-breakup-book.webp"
+  },
+  {
+    "id": "polywise",
+    "title": "Polywise",
+    "author": "Jessica Fern",
+    "started": "2026-01-07",
+    "status": "dnf",
+    "finished": null,
+    "notes": "The ebook was hard to read and I was interested in other books.",
+    "format": "ebook",
+    "tags": [
+      "relationships",
+      "psychology",
+      "lifestyle",
+      "polyamory",
+      "open relationships",
+      "self-help",
+      "social awareness"
+    ],
+    "cover": "../images/books/polywise.webp"
+  },
+  {
+    "id": "the-ethical-slut",
+    "title": "The Ethical Slut",
+    "author": "Janet W. Hardy and Dossier Easton",
+    "started": "2026-01-07",
+    "status": "finished",
+    "finished": "2026-01-15",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "purity culture",
+      "psychology",
+      "lifestyle",
+      "healing",
+      "trauma",
+      "social awareness",
+      "philosophy",
+      "open relationships",
+      "mental health",
+      "nsfw"
+    ],
+    "cover": "../images/books/the-ethical-slut.webp"
+  },
+  {
+    "id": "adult-children-of-emotionally-immature-parents",
+    "title": "Adult Children of Emotionally Immature Parents",
+    "author": "Lindsay C Gibson, Psyd",
+    "started": "2026-01-01",
+    "status": "finished",
+    "finished": "2026-01-07",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "psychology",
+      "mental health",
+      "self-help"
+    ],
+    "cover": "../images/books/adult-children-of-emotionally-immature-parents.webp"
+  },
+  {
+    "id": "ask-me-about-polyamory-the-best-of-kimchi-cuddles",
+    "title": "Ask Me About Polyamory: The best of kimchi cuddles",
+    "author": "Tikva Wolf",
+    "started": "2025-12-21",
+    "status": "dnf",
+    "finished": null,
+    "notes": null,
+    "format": "ecomic",
+    "tags": [
+      "humour",
+      "comic",
+      "lifestyle",
+      "relationships",
+      "polyamory"
+    ],
+    "cover": "../images/books/ask-me-about-polyamory-the-best-of-kimchi-cuddles.webp"
+  },
+  {
+    "id": "freakonomics-revised-and-expanded",
+    "title": "Freakonomics: Revised and expanded",
+    "author": "Steven D Levitt & Stephen J Dubner",
+    "started": "2025-12-12",
+    "status": "finished",
+    "finished": "2025-12-22",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "data",
+      "statistics",
+      "economics",
+      "social studies"
+    ],
+    "cover": "../images/books/freakonomics-revised-and-expanded.webp"
+  },
+  {
+    "id": "the-subtle-art-of-not-giving-a-fuck",
+    "title": "The Subtle Art of not Giving a Fuck",
+    "author": "Mark Manson",
+    "started": "2025-12-02",
+    "status": "finished",
+    "finished": "2025-12-04",
+    "notes": "Enjoy the process (workout out), gain the results (nice abs). Responsible for our own situation, fix things yourself.",
+    "format": "audiobook",
+    "tags": [
+      "psychology",
+      "self-help",
+      "philosophy",
+      "resilience"
+    ],
+    "cover": "../images/books/the-subtle-art-of-not-giving-a-fuck.webp"
+  },
+  {
+    "id": "everything-is-fucked",
+    "title": "Everything is Fucked",
+    "author": "Mark Manson",
+    "started": "2025-11-28",
+    "status": "finished",
+    "finished": "2025-12-02",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "psychology",
+      "self-help",
+      "philosophy",
+      "hope"
+    ],
+    "cover": "../images/books/everything-is-fucked.webp"
+  },
+  {
+    "id": "the-state-of-affairs",
+    "title": "The State of Affairs",
+    "author": "Esther Perel",
+    "started": "2025-11-15",
+    "status": "finished",
+    "finished": "2025-12-01",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "relationships",
+      "monogamy",
+      "trauma",
+      "healing",
+      "statistics",
+      "lifestyle",
+      "betrayal",
+      "sensitive"
+    ],
+    "cover": "../images/books/the-state-of-affairs.webp"
+  },
+  {
+    "id": "the-seven-principles-of-making-a-marriage-work",
+    "title": "The Seven Principles of Making a Marriage Work",
+    "author": "John M. Gottman, PHD",
+    "started": "2025-07-05",
+    "status": "finished",
+    "finished": "2025-07-26",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "relationships",
+      "advice",
+      "monogamy",
+      "healing"
+    ],
+    "cover": "../images/books/the-seven-principles-of-making-a-marriage-work.webp"
+  },
+  {
+    "id": "feminism-is-for-everybody",
+    "title": "Feminism is for Everybody",
+    "author": "Bell Hooks",
+    "started": "2025-05-31",
+    "status": "finished",
+    "finished": "2025-06-20",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "feminism",
+      "social studies",
+      "intersectionality",
+      "culture",
+      "purity culture",
+      "philosophy",
+      "society",
+      "human rights"
+    ],
+    "cover": "../images/books/feminism-is-for-everybody.webp"
+  },
+  {
+    "id": "running-is-my-therapy",
+    "title": "Running is my Therapy",
+    "author": "Scott Douglas",
+    "started": "2025-05-22",
+    "status": "dnf",
+    "finished": null,
+    "notes": null,
+    "format": "book",
+    "tags": [
+      "fitness",
+      "mental health",
+      "health",
+      "lifestyle",
+      "healing",
+      "statistics"
+    ],
+    "cover": "../images/books/running-is-my-therapy.webp"
+  },
+  {
+    "id": "the-last-wish",
+    "title": "The Last Wish",
+    "author": "Andrzej Sapkowski",
+    "started": "2025-03-05",
+    "status": "finished",
+    "finished": "2025-03-20",
+    "notes": null,
+    "format": "ebook",
+    "tags": [
+      "fiction",
+      "fantasy",
+      "romance",
+      "adventure"
+    ],
+    "cover": "../images/books/the-last-wish.webp"
+  },
+  {
+    "id": "she-comes-first",
+    "title": "She Comes First",
+    "author": "Ian Kerner",
+    "started": "2025-03-07",
+    "status": "finished",
+    "finished": "2025-03-13",
+    "notes": null,
+    "format": "ebook",
+    "tags": [
+      "relationships",
+      "anatomy",
+      "sex",
+      "self-help",
+      "advice",
+      "nsfw"
+    ],
+    "cover": "../images/books/she-comes-first.webp"
+  },
+  {
+    "id": "polysecure",
+    "title": "Polysecure",
+    "author": "Jessica Fern",
+    "started": "2025-01-02",
+    "status": "finished",
+    "finished": "2025-01-22",
+    "notes": null,
+    "format": "audiobook",
+    "tags": [
+      "relationships",
+      "polyamory",
+      "society",
+      "lifestyle",
+      "psychology"
+    ],
+    "cover": "../images/books/polysecure.webp"
+  }
+]
