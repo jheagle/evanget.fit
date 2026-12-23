@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content'
+import { booksOnTopic } from '../../books/booksOnTopic.ts'
+import { slugify } from '../../books/slugify.ts'
+import BookList from '../../components/BookList.astro'
+import Page from '../../layouts/Page.astro'
+
+/** A page per topic, so a link can be shared about just that one, with its own title in the preview. */
+export const getStaticPaths = async () => {
+  const books = (await getCollection('books')).map(({ data }) => data)
+  const topics = [...new Set(books.flatMap((book) => book.tags))]
+  return topics.map((topic) => ({ params: { topic: slugify(topic) }, props: { topic, ...booksOnTopic(books, topic) } }))
+}
+
+const { topic, books, leftOut, hiddenBy } = Astro.props
+const count = `${books.length} ${books.length === 1 ? 'book' : 'books'}`
+const titles = books.slice(0, 3).map((book) => book.title)
+const description = `${count} Evan Heagle has been reading, on ${topic}: ${titles.join('; ')}${books.length > 3 ? ' and more' : ''}.`
+---
+
+<Page title={`Books: ${topic} | evanget.fit`} description={description} card="books">
+  <div class="max-w-3xl">
+    <p><a class="inline-block py-1" href="/books/">&larr; All books</a></p>
+    <h1 class="mt-4 text-4xl font-bold tracking-tight lg:text-5xl">Books: {topic}</h1>
+    <p class="mt-4 text-xl text-muted">{count} from my reading list, newest first, including any I didn’t finish.</p>
+    {
+      leftOut > 0 && (
+        <p class="mt-3 text-sm text-muted">
+          {leftOut} more {leftOut === 1 ? 'is' : 'are'} also marked {hiddenBy.join(' or ')}:{' '}
+          <a href={`/books/?show=${hiddenBy.join(',')}`}>see the full list</a>.
+        </p>
+      )
+    }
+    <BookList books={books} />
+  </div>
+</Page>
