@@ -1,4 +1,4 @@
-# Type check and build every pull request. Make "tests" a required check in the ruleset for main.
+# Type check, test and build every pull request. Make "tests" a required check in the ruleset for main.
 name: tests
 
 on:
@@ -20,4 +20,5 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run check
+      - run: npm test
       - run: npm run build
