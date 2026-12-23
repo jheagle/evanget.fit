@@ -2,9 +2,15 @@
 import { Image } from 'astro:assets'
 import { getCollection } from 'astro:content'
 import Page from '../layouts/Page.astro'
+import anchorSkunkChair from '../images/ideas-anchor-skunk-chair.jpg'
+import bouquet from '../images/garden-pick-your-own-bouquet.jpg'
+import clover from '../images/garden-clover-replace-grass.jpg'
+import frogEye from '../images/frog-eye-zipper-eyelid.jpg'
 import halfMarathon from '../images/2025-toronto-half-marathon.jpg'
 import tryATri from '../images/2026-cornwall-try-a-tri-running.jpg'
 import deadHang from '../images/2026-toronto-pride-5k-deadhang.jpg'
+import laKnight from '../images/sketch-la-knight.jpg'
+import wildflowers from '../images/garden-front-wildflowers.jpg'
 
 const posts = (await getCollection('posts')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
 
@@ -31,6 +37,43 @@ const videos = [
     height: 1280,
     label: 'Evan doing six chin-ups with a 25 lb plate on a belt',
     caption: 'Six weighted chin-ups with 25 lbs.'
+  }
+]
+
+const garden = [
+  { src: wildflowers, alt: 'A bed of wildflowers in full bloom', caption: 'Wildflowers where the lawn used to be.' },
+  { src: clover, alt: 'White clover growing in place of grass, beside a stone path', caption: 'White clover instead of grass.' },
+  {
+    src: bouquet,
+    alt: 'Evan holding a large bouquet of mixed flowers in a metal pot',
+    caption: 'A pick-your-own bouquet from a local farm, with many of the same flowers I grow at home.'
+  }
+]
+
+const drawings = [
+  { src: laKnight, alt: 'Pencil portrait of the wrestler LA Knight', caption: 'LA Knight, drawn for a birthday card.' },
+  {
+    src: anchorSkunkChair,
+    alt: 'A sketchbook page of four pencil drawings: an anchor, a skunk, a desk chair and Van Gogh’s ear',
+    caption: 'Four prompts: an anchor, a skunk, a desk chair and Van Gogh’s ear.'
+  },
+  {
+    src: frogEye,
+    alt: 'An enlarged drawing of a frog’s eye, with a zipper drawn around it as an eyelid',
+    caption: 'An enlarged frog’s eye, with a zipper as an eyelid. I was 15.'
+  }
+]
+
+const hobbies = [
+  {
+    name: 'Gardening',
+    text: 'I replaced almost all of my lawn with white clover, wildflowers and native plants. They’re better for pollinators and the environment, and far less work and money to keep up than grass.',
+    photos: garden
+  },
+  {
+    name: 'Drawing',
+    text: 'I’ve drawn since my teens. These days, prompts from 642 Things to Draw keep me going, plus the occasional commission from my son.',
+    photos: drawings
   }
 ]
 
@@ -184,6 +227,37 @@ const accounts = [
       <li><strong>Get your bloodwork done.</strong> It’s easier to fix things early.</li>
       <li><strong>Plan your rest.</strong> Sore muscles are still recovering, so train something else that day.</li>
     </ul>
+  </section>
+
+  <section class="mt-20">
+    <h2 class="text-3xl font-semibold">Outside the gym</h2>
+    {
+      hobbies.map(({ name, text, photos }) => (
+        <>
+          <h3 class="mt-8 text-xl font-semibold">{name}</h3>
+          <p class="mt-2 max-w-prose">{text}</p>
+          <div class="mt-6 grid gap-6 sm:grid-cols-3">
+            {photos.map(({ src, alt, caption }) => (
+              <figure>
+                <Image
+                  class:list={['w-full rounded-lg object-cover', photos === garden ? 'aspect-3/4 object-top' : 'aspect-square']}
+                  src={src}
+                  widths={[480, 620]}
+                  sizes="(min-width: 64rem) 20rem, (min-width: 40rem) 30vw, 100vw"
+                  alt={alt}
+                />
+                <figcaption class="mt-2 text-sm text-muted">{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </>
+      ))
+    }
+    <h3 class="mt-10 text-xl font-semibold">Community</h3>
+    <p class="mt-2 max-w-prose">
+      I use my platform to support feminist and LGBTQ+ causes, and I stay involved locally in Durham Region, sometimes in
+      person at council meetings.
+    </p>
   </section>
 
   <section class="mt-20">
