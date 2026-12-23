@@ -3,6 +3,18 @@ import '@fontsource-variable/atkinson-hyperlegible-next/wght.css'
 import '@fontsource-variable/lexend/wght.css'
 import '../styles/site.css'
 
+/** Images for link previews, in public/ (made from scripts/social-card/). */
+const cards = {
+  site: {
+    file: '/social-card.png',
+    alt: 'evanget.fit: lifting, running and swimming, with Evan at the Toronto half marathon, the clock reading 1:45:01'
+  },
+  books: {
+    file: '/books-card.png',
+    alt: 'Books on evanget.fit: what I’ve been reading, on health, relationships, society and more, with six covers'
+  }
+}
+
 interface Props {
   title: string
   description: string
@@ -10,13 +22,15 @@ interface Props {
   lang?: string
   /** Keep the page out of search results (the 404 page). */
   noindex?: boolean
+  /** The link preview's image. */
+  card?: keyof typeof cards
   /** Put before the path in the visit counts, so the 404 page's visits don't look like real pages. */
   countPrefix?: string
 }
 
-const { title, description, lang = 'en-CA', noindex = false, countPrefix = '' } = Astro.props
+const { title, description, lang = 'en-CA', noindex = false, card = 'site', countPrefix = '' } = Astro.props
 const canonical = new URL(Astro.url.pathname, Astro.site)
-const card = new URL('/social-card.png', Astro.site)
+const { file, alt } = cards[card]
 ---
 
 <!doctype html>
@@ -37,13 +51,10 @@ const card = new URL('/social-card.png', Astro.site)
           <meta property="og:title" content={title} />
           <meta property="og:description" content={description} />
           <meta property="og:url" content={canonical} />
-          <meta property="og:image" content={card} />
+          <meta property="og:image" content={new URL(file, Astro.site)} />
           <meta property="og:image:width" content="1200" />
           <meta property="og:image:height" content="630" />
-          <meta
-            property="og:image:alt"
-            content="evanget.fit: lifting, running and swimming, with Evan at the Toronto half marathon, the clock reading 1:45:01"
-          />
+          <meta property="og:image:alt" content={alt} />
           <meta name="twitter:card" content="summary_large_image" />
         </>
       )
