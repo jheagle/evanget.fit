@@ -1,0 +1,50 @@
+---
+import Page from '../layouts/Page.astro'
+
+const features = [
+  { name: 'Knows what’s rested', text: 'See which muscles have recovered and which still need a day, then pick what to train.' },
+  { name: 'Quick to log', text: 'Your sets, reps and weights, in kilograms or pounds, on your phone at the gym.' },
+  { name: 'Shows your progress', text: 'Charts of your lifts and your training days, so you can see what’s working.' },
+  { name: 'Keeps your data yours', text: 'Your workouts are about your health, so privacy comes first. No ads, and nothing sold.' }
+]
+---
+
+<Page
+  title="Relevo Fit | Coming soon"
+  description="Relevo Fit is a workout app that plans around recovery: train the muscles that are ready, rest the ones that aren’t. Coming soon."
+>
+  <p class="font-heading text-xl font-semibold text-accent">Coming soon</p>
+  <h1 class="mt-2 text-4xl font-bold tracking-tight lg:text-6xl">Relevo Fit</h1>
+  <p class="mt-6 max-w-prose text-xl">
+    A workout app that plans around recovery. Train the muscles that are ready, and rest the ones that aren’t.
+  </p>
+  <p class="mt-4 max-w-prose text-muted">
+    <i lang="es">Relevo</i> is Spanish for relay. Your muscles take turns, like runners passing a baton.
+  </p>
+
+  <section class="mt-16">
+    <h2 class="text-3xl font-semibold">What I’m building</h2>
+    <dl class="mt-6 grid gap-x-12 gap-y-8 sm:grid-cols-2">
+      {
+        features.map(({ name, text }) => (
+          <div class="border-l-4 border-accent pl-4">
+            <dt class="font-heading text-xl font-semibold">{name}</dt>
+            <dd class="mt-1">{text}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="mt-16 max-w-prose">
+    <h2 class="text-3xl font-semibold">Why I’m making it</h2>
+    <p class="mt-4">
+      I’m Evan. I lift, run and swim, and the rule I follow most is recovery. I wanted an app that plans the way I
+      train, so I’m building one and using my own training to test it.
+    </p>
+    <p class="mt-4">
+      There’s no release date yet. Until then, <a href="/">see how I train</a> or follow along on
+      <a href="https://www.instagram.com/evan.get.fit/">Instagram</a>.
+    </p>
+  </section>
+</Page>
