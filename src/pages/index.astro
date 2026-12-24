@@ -80,11 +80,11 @@ const hobbies = [
 const goals = ['A 5K under 20 minutes', 'A 225 lb bench press', 'My first muscle-up']
 
 const accounts = [
+  { name: 'rednote', chineseName: '小红书', href: 'https://www.rednote.com/user/profile/678a8e4a000000000e01dbb0' },
   { name: 'Instagram', href: 'https://www.instagram.com/evan.get.fit/' },
   { name: 'YouTube', href: 'https://www.youtube.com/@EvanGetFit' },
   { name: 'Strava', href: 'https://www.strava.com/athletes/136044729' },
-  { name: 'Facebook', href: 'https://www.facebook.com/evan.get.fit' },
-  { name: 'rednote', href: 'https://www.rednote.com/user/profile/678a8e4a000000000e01dbb0' }
+  { name: 'Facebook', href: 'https://www.facebook.com/evan.get.fit' }
 ]
 ---
 
@@ -265,7 +265,16 @@ const accounts = [
     <h2 class="text-3xl font-semibold">Follow along</h2>
     <p class="mt-4">I post workouts, races and progress as I go.</p>
     <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-lg">
-      {accounts.map(({ name, href }) => <li><a class="inline-block py-1" href={href}>{name}</a></li>)}
+      {
+        accounts.map(({ name, chineseName, href }) => (
+          <li>
+            <a class="inline-block py-1" href={href}>
+              {name}
+              {chineseName && <>(<span lang="zh-Hans">{chineseName}</span>)</>}
+            </a>
+          </li>
+        ))
+      }
     </ul>
   </section>
 </Page>
